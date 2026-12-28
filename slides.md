@@ -65,7 +65,7 @@ hideFooter: true
     <div class="timeline-body">
       <strong>业务落地与交付完成</strong>
       <ul class="timeline-list">
-        <li>自动化营销系统接到业务、运营、物流日常工作，全站表单改为自研</li>
+        <li>自动化营销系统接入业务、运营、物流日常工作，全站表单改为自研</li>
         <li>NE503 交付完成，Player SDK 封装成通用能力并回接</li>
         <li>完成物流报价工具</li>
       </ul>
@@ -81,10 +81,10 @@ hideFooter: true
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">独立站</p>
-    <p class="overview-copy">今年完成架构重构。官网前台迁到 Next.js，7 月 29 日全量上线，购买仍用 WooCommerce。上半年增强完善了平台监控。</p>
+    <p class="overview-copy">今年完成架构重构。官网前台迁到 Next.js，7 月 29 日全量上线，购买仍用 WooCommerce。</p>
     <ul class="panel-list">
       <li>展示页和内容页迁到 Next.js，后续改版不用再绑旧主题。</li>
-      <li>上半年增强完善平台监控，用 Beszel、Uptime Kuma、Sentry 看服务器、站点和页面报错。</li>
+      <li>上半年完善了平台监控，用 Beszel、Uptime Kuma、Sentry 看服务器、站点和页面报错。</li>
       <li>数据容灾：代码、文件和数据库自动备份到另一台服务器。</li>
     </ul>
   </div>
@@ -112,7 +112,7 @@ hideFooter: true
 
 <p class="kicker">独立站</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年完成独立站架构重构。官网前台原来在 WordPress 上，页面偏重，改版也绑在旧主题里；展示页和内容页迁到 Next.js，购买继续用 WooCommerce，7 月 29 日全量上线。上半年增强完善了平台监控，站点能不能打开、服务器是否正常、页面有没有报错，都能即使通知。数据容灾方面，代码、文件和数据库自动化备份到本地和异地服务器。</p>
+<p class="section-lead">今年完成独立站架构重构。官网前台原来在 WordPress 上，页面偏重，改版也绑在旧主题里；展示页和内容页迁到 Next.js，购买继续用 WooCommerce，7 月 29 日全量上线。上半年完善了平台监控，站点能不能打开、服务器是否正常、页面有没有报错，都能及时通知。数据容灾方面，代码、文件和数据库自动化备份到本地和异地服务器。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
@@ -121,7 +121,7 @@ hideFooter: true
   </div>
   <div class="panel is-brand">
     <p class="panel-kicker">监控</p>
-    <p class="overview-copy">上半年增强完善平台监控。Beszel 看主机和容器，Uptime Kuma 看站点能不能打开，Sentry 看页面报错，每周一做全站死链巡检。</p>
+    <p class="overview-copy">上半年完善平台监控。Beszel 看主机和容器，Uptime Kuma 看站点能不能打开，Sentry 看页面报错，每周一做全站死链巡检。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">数据容灾</p>
@@ -169,7 +169,7 @@ hideFooter: true
 <div class="benefit-rest">
   <div class="panel">
     <p class="panel-kicker">可复用组件</p>
-    <p>按钮、输入、弹窗、分页、上传、下拉选择、表单和菜单收成公共组件，活动和内容页直接复用。</p>
+    <p>按钮、输入框、弹窗、分页、上传、下拉选择、表单和菜单收成公共组件，活动和内容页直接复用。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">工程与发布</p>
@@ -185,12 +185,12 @@ hideFooter: true
 
 <p class="kicker">自动化营销系统</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年做成自动化营销系统。客户信息、独立站订单和用户行为原来分散在不同地方，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集。</p>
+<p class="section-lead">今年落地自动化营销系统。客户信息、独立站订单和用户行为原来分散在不同地方，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">数据来源</p>
-    <p class="overview-copy">收到三类数据：客户档案和往来记录，独立站的订单，以及站上的浏览、下载、加购和留资。</p>
+    <p class="overview-copy">汇集三类数据：客户档案和往来记录，独立站的订单，以及站内浏览、下载、加购和留资。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">数据处理</p>
@@ -223,7 +223,7 @@ hideFooter: true
   <div class="panel">
     <p class="panel-kicker">物流</p>
     <h2>跟进订单与运单</h2>
-    <p>自动化同步独立站、飞书和系统三端的订单与运单状态。</p>
+    <p>自动同步独立站、飞书和系统三端的订单与运单状态。</p>
     <p class="panel-result">订单和物流提醒，备货与运输进度可追踪。</p>
   </div>
 </div>
@@ -237,7 +237,7 @@ hideFooter: true
   <div class="panel is-brand">
     <p class="panel-kicker">01</p>
     <h2>评分与客户推荐</h2>
-    <p>按浏览、下载、加购、留资等行为打分，并按行为做针对性推送。</p>
+    <p>根据浏览、下载、加购、留资等行为自动打分，并做针对性推送。</p>
     <p class="panel-result">帮助识别更值得跟进的客户，支持意向客户自动分配。</p>
   </div>
   <div class="panel">
@@ -258,7 +258,7 @@ hideFooter: true
 
 <p class="kicker">NE503</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年完成 NE503 Web 端交付，覆盖设备管理、视频预览、模型与应用和系统配置，完成 UI 设计，并补齐多语言、主题和移动端。下半年把 NE301、NE503 已有的视频流播放器封装成通用 Player SDK，按浏览器能力在 MSE、WebCodecs、WebAssembly 之间自适配。</p>
+<p class="section-lead">今年完成 NE503 Web 端交付，覆盖设备管理、视频预览、模型与应用和系统配置，完成 UI 设计，并补齐多语言、主题和移动端适配。下半年把 NE301、NE503 已有的视频流播放器封装成通用 Player SDK，按浏览器能力在 MSE、WebCodecs、WebAssembly 之间自适配。</p>
 
 <div class="cols-2 fill">
   <div class="panel is-brand">
@@ -267,7 +267,6 @@ hideFooter: true
       <li>完成设备管理、视频预览、模型与应用、系统配置等核心页面。</li>
       <li>完成 UI 设计，并补齐多语言、暗亮色主题和移动端适配。</li>
       <li>跟进测试并完成问题修复，主线交付完成。</li>
-      <li>播放能力从单台设备页面里抽出来，做成可复用的 SDK。</li>
     </ul>
   </div>
   <div class="panel">
@@ -322,11 +321,11 @@ hideFooter: true
   </div>
   <div class="panel">
     <p class="panel-kicker">02 · 自动化营销系统</p>
-    <p class="overview-copy">平台已经汇集客户、订单和行为。明年保证这些数据发挥更多价值。</p>
+    <p class="overview-copy">平台已汇集客户、订单和用户行为数据，明年重点让这些数据发挥更大业务价值。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">03 · 保证独立站稳定</p>
-    <p class="overview-copy">保证官网和电商内容正常发布，系统稳定运行。</p>
+    <p class="overview-copy">保障官网和电商内容正常发布，系统稳定运行。</p>
   </div>
 </div>
 
