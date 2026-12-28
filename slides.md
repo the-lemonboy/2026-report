@@ -45,7 +45,6 @@ hideFooter: true
       <ul class="timeline-list">
         <li>官网、电商迭代和 NE503 Web 端开发</li>
         <li>海外服务器迁移、跨机自动备份</li>
-        <li>增强完善平台监控</li>
         <li>博客等 AI 提效工具落地</li>
       </ul>
     </div>
@@ -68,7 +67,6 @@ hideFooter: true
       <ul class="timeline-list">
         <li>自动化营销系统接到业务、运营、物流日常工作，全站表单改为自研</li>
         <li>NE503 交付完成，Player SDK 封装成通用能力并回接</li>
-        <li>蓝绿部署落地</li>
         <li>完成物流报价工具</li>
       </ul>
     </div>
@@ -104,7 +102,7 @@ hideFooter: true
     <p class="overview-copy">Web 端今年交付完成。下半年把 NE301、NE503 上已有的视频流播放器，借助 AI 封装成通用 Player SDK。</p>
     <ul class="panel-list">
       <li>完成设备管理、视频预览、模型与应用、系统配置。</li>
-      <li>补齐多语言、暗亮色主题、移动端适配和登录加密。</li>
+      <li>完成 UI 设计，并补齐多语言、暗亮色主题和移动端适配。</li>
       <li>SDK 方便项目接入，内部按浏览器能力在 MSE、WebCodecs、WebAssembly 之间自适配。</li>
     </ul>
   </div>
@@ -135,32 +133,51 @@ hideFooter: true
 
 <p class="kicker">独立站重构</p>
 <h1>重构收益</h1>
+<p class="section-lead">打开更快，核心逻辑测试覆盖高，页面组件可以复用。</p>
 
-<div class="benefit-grid">
-  <div class="panel is-brand">
-    <p class="panel-kicker">打开更快</p>
-    <h2>真实用户体验改善</h2>
-    <p>页面从偏重的 WordPress 前台拆出。上线后用 Google CrUX 看过，核心页面加载明显改善。</p>
+<div class="metric-pair">
+  <div>
+    <p class="panel-kicker">CrUX</p>
+    <table class="metric-table">
+      <thead>
+        <tr><th>项目</th><th>结果</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>首页 LCP</td><td>降低 60%</td></tr>
+        <tr><td>三个核心产品页 LCP</td><td>降低 30%～44%</td></tr>
+        <tr><td>移动端和桌面端</td><td>LCP、INP、CLS 均为良好</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div>
+    <p class="panel-kicker">测试覆盖</p>
+    <table class="metric-table">
+      <thead>
+        <tr><th>范围</th><th>结果</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>核心逻辑与接口</td><td>95.0%</td></tr>
+        <tr><td>服务端 API</td><td>97.8%</td></tr>
+        <tr><td>全仓语句覆盖</td><td>34.8%</td></tr>
+        <tr><td>单元测试</td><td>94 个文件 / 529 个用例</td></tr>
+      </tbody>
+    </table>
+    <p class="metric-note">静态展示页由 Playwright E2E 和链接检查覆盖。</p>
+  </div>
+</div>
+
+<div class="benefit-rest">
+  <div class="panel">
+    <p class="panel-kicker">可复用组件</p>
+    <p>按钮、输入、弹窗、分页、上传、下拉选择、表单和菜单收成公共组件，活动和内容页直接复用。</p>
   </div>
   <div class="panel">
-    <p class="panel-kicker">工程化</p>
-    <h2>规范、检查、发布成套</h2>
-    <p>TypeScript、组件化和目录规范落地。CI 跑 lint、类型检查和单元测试。新官网发布走蓝绿，并做 CD、Lighthouse 和内外链冒烟。</p>
+    <p class="panel-kicker">工程与发布</p>
+    <p>TypeScript、组件化和目录规范落地。CI 跑 lint、类型检查和单元测试。新官网发布走蓝绿，并做 Lighthouse 和内外链冒烟。</p>
   </div>
   <div class="panel">
-    <p class="panel-kicker">测试</p>
-    <h2>改版后能按流程再测一遍</h2>
-    <p>补齐 Vitest、Playwright E2E 和提交前链接检查。</p>
-  </div>
-  <div class="panel">
-    <p class="panel-kicker">迭代更顺</p>
-    <h2>展示与电商拆开</h2>
-    <p>改版不再绑在 WordPress 主题上，后续页面和活动页交付成本下降。</p>
-  </div>
-  <div class="panel">
-    <p class="panel-kicker">电商衔接</p>
-    <h2>官网和购买页接得上</h2>
-    <p>WooCommerce 密钥走服务端代理。官网与电商的导航、页脚和活动栏保持一致。</p>
+    <p class="panel-kicker">展示与电商</p>
+    <p>改版不再绑在 WordPress 主题上。WooCommerce 密钥走服务端代理，官网与电商的导航、页脚和活动栏保持一致。</p>
   </div>
 </div>
 
@@ -168,7 +185,7 @@ hideFooter: true
 
 <p class="kicker">自动化营销系统</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年做成自动化营销系统。客户信息、独立站订单和用户行为原来分散在不同地方，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集，给业务、运营、物流日常使用。</p>
+<p class="section-lead">今年做成自动化营销系统。客户信息、独立站订单和用户行为原来分散在不同地方，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
@@ -201,12 +218,12 @@ hideFooter: true
     <p class="panel-kicker">运营</p>
     <h2>看站点与用户行为</h2>
     <p>查看独立站与 Wiki 的站点、用户行为数据。</p>
-    <p class="panel-result">站点数据总结，减少人工翻后台对表。</p>
+    <p class="panel-result">站点数据总结，生成报告。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">物流</p>
     <h2>跟进订单与运单</h2>
-    <p>查看三端同步后的订单与运单状态。</p>
+    <p>自动化同步独立站、飞书和系统三端的订单与运单状态。</p>
     <p class="panel-result">订单和物流提醒，备货与运输进度可追踪。</p>
   </div>
 </div>
@@ -239,42 +256,16 @@ hideFooter: true
 
 ---
 
-<p class="kicker">自动化营销系统</p>
-<h1>项目难点</h1>
-
-<div class="cols-3 fill">
-  <div class="panel is-brand">
-    <p class="panel-kicker">跨角色协作</p>
-    <h2>数据原先是散的</h2>
-    <p>客户数据散落在官网、独立站、飞书和邮箱。</p>
-    <p class="panel-result">分别与业务、运营、物流核对日常工作，上线后补文档并培训。</p>
-  </div>
-  <div class="panel">
-    <p class="panel-kicker">三个系统数据要一致</p>
-    <h2>客户、询盘、订单要一致</h2>
-    <p>飞书、独立站、自动化营销系统里的客户、询盘、订单必须长期一致。</p>
-    <p class="panel-result">统一字段、状态变化和附件关联。</p>
-  </div>
-  <div class="panel">
-    <p class="panel-kicker">数据增长后的性能</p>
-    <h2>查询和统计压力上升</h2>
-    <p>看板、评分和汇总变慢，群发回执曾占满连接池。</p>
-    <p class="panel-result">引入快照表，评分结果提前算好保存，并修复连接被占满的问题。发版走蓝绿，服务不中断。</p>
-  </div>
-</div>
-
----
-
 <p class="kicker">NE503</p>
 <h1>项目概览</h1>
-<p class="section-lead">Web 端今年交付完成，设备管理、视频预览、模型与应用、系统配置这些页面都已做完，并补了多语言、主题、移动端和登录加密。Player SDK 基于此前在 NE301、NE503 上做过的视频流播放器，下半年借助 AI 封装成通用 SDK，方便项目接入；内部按浏览器能力在 MSE、WebCodecs、WebAssembly 之间自适配，兼容性更好。</p>
+<p class="section-lead">今年完成 NE503 Web 端交付，覆盖设备管理、视频预览、模型与应用和系统配置，完成 UI 设计，并补齐多语言、主题和移动端。下半年把 NE301、NE503 已有的视频流播放器封装成通用 Player SDK，按浏览器能力在 MSE、WebCodecs、WebAssembly 之间自适配。</p>
 
 <div class="cols-2 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">Web 端交付</p>
     <ul class="plain-list">
       <li>完成设备管理、视频预览、模型与应用、系统配置等核心页面。</li>
-      <li>补齐多语言、暗亮色主题、移动端适配和登录加密。</li>
+      <li>完成 UI 设计，并补齐多语言、暗亮色主题和移动端适配。</li>
       <li>跟进测试并完成问题修复，主线交付完成。</li>
       <li>播放能力从单台设备页面里抽出来，做成可复用的 SDK。</li>
     </ul>
@@ -297,20 +288,20 @@ hideFooter: true
 
 <p class="kicker">总结</p>
 <h1>工作变化</h1>
-<p class="section-lead">今年下半年，工作从主要做前端，慢慢转到一个产品从需求分析到落地。页面和功能还在做，同时要从需求开始跟，把系统接到业务、运营、物流的日常工作里，并跟到他们真正用起来。</p>
+<p class="section-lead">今年最大的变化，是从按需求交付前端页面，转向深入业务，把一个产品从需求分析跟到落地用起来。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
-    <p class="panel-kicker">前端工作</p>
-    <p class="overview-copy">上半年和此前，主要按需求交付页面和交互，把官网、电商和设备侧功能按时做完。</p>
+    <p class="panel-kicker">角色变化</p>
+    <p class="overview-copy">上半年以按需求交付页面和交互为主；下半年在独立站重构和自动化营销系统上，开始主动推进方案，并跟到各角色日常落地。</p>
   </div>
   <div class="panel">
-    <p class="panel-kicker">产品落地</p>
-    <p class="overview-copy">下半年开始从需求分析跟到落地。要和业务、运营、物流对日常工作，把客户、订单、表单和邮件接到同一套系统里。</p>
+    <p class="panel-kicker">能力沉淀</p>
+    <p class="overview-copy">写代码之外，开始真正了解业务、运营、物流的实际运转，从具体场景里找到技术的价值点；同时把播放器、公共组件和 AI 工具沉淀成可复用能力。</p>
   </div>
   <div class="panel">
-    <p class="panel-kicker">跟到用起来</p>
-    <p class="overview-copy">功能上线后还要补文档、做培训，并核对飞书、独立站和平台里的数据是否一致，让各角色能在平台里完成日常跟进。</p>
+    <p class="panel-kicker">仍需加强</p>
+    <p class="overview-copy">一是项目前期的沟通对齐，启动前把真实诉求、边界和验收口径聊透，减少返工；二是上线后的效果追踪，补齐使用反馈与量化指标，验证系统是否真正发挥价值。</p>
   </div>
 </div>
 
@@ -318,36 +309,24 @@ hideFooter: true
 
 <p class="kicker">2027 计划</p>
 <h1>明年主要规划</h1>
-<p class="section-lead">明年继续把已经做成的系统用起来：小范围验证 AI 自动化拓客，把自动化营销系统里的客户、订单和行为接到具体跟进动作上，并保证独立站稳定运行。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">01 · AI 自动化拓客</p>
-    <p class="overview-copy">这是明年的实验性工具。从现有客户出发，先验证这条流程能不能跑通。</p>
+    <p class="overview-copy">从现有客户出发，先验证这条流程能不能跑通。</p>
     <ul class="panel-list">
       <li>寻找相似的海外目标公司。</li>
       <li>定位决策人，并确认可用的联系方式。</li>
       <li>小范围、低速联系，避免粗放群发。</li>
-      <li>把有效回信交给销售跟进，并写回平台。</li>
     </ul>
   </div>
   <div class="panel">
     <p class="panel-kicker">02 · 自动化营销系统</p>
-    <p class="overview-copy">平台已经汇集客户、订单和行为。明年把这些数据接到跟进和触达上，减少靠人工翻后台、对表格。</p>
-    <ul class="panel-list">
-      <li>按行为和评分找出该跟进的客户，自动分配并提醒。</li>
-      <li>加购未支付、反复浏览产品时，及时通知业务。</li>
-      <li>回信和跟进结果写回平台，决定下一轮怎么发。</li>
-    </ul>
+    <p class="overview-copy">平台已经汇集客户、订单和行为。明年保证这些数据发挥更多价值。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">03 · 保证独立站稳定</p>
-    <p class="overview-copy">重构已经完成。明年保证官网和电商稳定运行，出了问题能发现，数据能恢复。</p>
-    <ul class="panel-list">
-      <li>继续做站点、服务器和页面异常监控，以及每周死链巡检。</li>
-      <li>继续做数据容灾，代码、文件和数据库按周期备份到另一台服务器。</li>
-      <li>发布走检查，保障正常访问和正常成交。</li>
-    </ul>
+    <p class="overview-copy">保证官网和电商内容正常发布，系统稳定运行。</p>
   </div>
 </div>
 

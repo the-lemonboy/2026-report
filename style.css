@@ -498,7 +498,8 @@ table.data td strong {
   border-top-color: var(--brand);
 }
 
-.panel .panel-kicker {
+.panel .panel-kicker,
+.metric-pair .panel-kicker {
   margin: 0 0 8px;
   color: var(--brand);
   font-size: 13px;
@@ -585,6 +586,61 @@ table.data td strong {
 
 .stack-rows.compact .stack-row {
   padding: 10px 0;
+}
+
+.metric-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 18px;
+}
+
+.metric-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.metric-table th,
+.metric-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.metric-table th {
+  background: var(--head);
+  font-size: 13px;
+}
+
+.metric-table td:last-child {
+  font-weight: 650;
+}
+
+.metric-note {
+  margin: 8px 0 0;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.benefit-rest {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.benefit-rest .panel {
+  min-height: 0;
+}
+
+.benefit-rest p:last-child {
+  margin: 0;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.55;
 }
 
 .benefit-grid {
