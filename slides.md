@@ -312,7 +312,7 @@ hideFooter: true
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">01 · AI 自动化拓客</p>
-    <p class="overview-copy">从现有客户出发，先验证这条流程能不能跑通。</p>
+    <p class="overview-copy">从现有客户出发，AI自动化抓取更多企业客户信息。</p>
     <ul class="panel-list">
       <li>寻找相似的海外目标公司。</li>
       <li>定位决策人，并确认可用的联系方式。</li>
