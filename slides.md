@@ -185,7 +185,7 @@ hideFooter: true
 
 <p class="kicker">自动化营销系统</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年落地自动化营销系统。客户信息、独立站订单和用户行为原来分散在不同地方，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集。</p>
+<p class="section-lead">今年落地自动化营销系统。他是一个客户信息采集并汇总多个平台信息的系统。客户信息、独立站订单和用户行为原来分散在不同平台，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
@@ -244,7 +244,7 @@ hideFooter: true
     <p class="panel-kicker">02</p>
     <h2>SES 邮件群发</h2>
     <p>集成亚马逊 SES，做预检、非法地址拉黑和发送限流，往来邮件按会话归纳。</p>
-    <p class="panel-result">平台内可群发，业务不必在多个邮箱和后台之间切换。</p>
+    <p class="panel-result">平台内可通过工作流方式建立群发工作流，方便批量进行邮件群发</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">03</p>
@@ -296,11 +296,11 @@ hideFooter: true
   </div>
   <div class="panel">
     <p class="panel-kicker">能力沉淀</p>
-    <p class="overview-copy">写代码之外，开始真正了解业务、运营、物流的实际运转，从具体场景里找到技术的价值点；同时把播放器、公共组件和 AI 工具沉淀成可复用能力。</p>
+    <p class="overview-copy">写代码之外，开始真正了解业务、运营、物流的实际运转，从具体场景里找到技术的价值点。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">仍需加强</p>
-    <p class="overview-copy">一是项目前期的沟通对齐，启动前把真实诉求、边界和验收口径聊透，减少返工；二是上线后的效果追踪，补齐使用反馈与量化指标，验证系统是否真正发挥价值。</p>
+    <p class="overview-copy">一是项目前期的沟通对齐，启动前把真实诉求、边界和验收口径聊透；二是上线后的效果追踪，补齐使用反馈与量化指标，验证系统是否真正发挥价值。</p>
   </div>
 </div>
 
