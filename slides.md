@@ -43,7 +43,7 @@ hideFooter: true
     <div class="timeline-body">
       <strong>交付与基建</strong>
       <ul class="timeline-list">
-        <li>官网、电商迭代和 NE503 Web 端开发</li>
+        <li>独立站迭代和 NE503 Web 端开发</li>
         <li>海外服务器迁移、跨机自动备份</li>
         <li>博客等 AI 提效工具落地</li>
       </ul>
@@ -54,7 +54,7 @@ hideFooter: true
     <div class="timeline-body">
       <strong>两条主线启动</strong>
       <ul class="timeline-list">
-        <li>5 月起推进独立站拆分，7 月 29 日 Next.js 全量上线</li>
+        <li>5 月起推进独立站拆分，新架构独立站上线</li>
         <li>同月完成自动化营销系统首版并接入官网</li>
         <li>对接星纵开放平台，上线隧道中转平台</li>
       </ul>
@@ -65,7 +65,7 @@ hideFooter: true
     <div class="timeline-body">
       <strong>业务落地与交付完成</strong>
       <ul class="timeline-list">
-        <li>自动化营销系统接入业务、运营、物流日常工作，全站表单改为自研</li>
+        <li>自动化营销系统接入业务、运营、物流日常工作。</li>
         <li>NE503 交付完成，Player SDK 封装成通用能力并回接</li>
         <li>完成物流报价工具</li>
       </ul>
@@ -81,7 +81,7 @@ hideFooter: true
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">独立站</p>
-    <p class="overview-copy">今年完成架构重构。官网前台迁到 Next.js，7 月 29 日全量上线，购买仍用 WooCommerce。</p>
+    <p class="overview-copy">今年完成架构重构。官网前台迁到 Next.js，七月底全量上线，电商部分仍用 WooCommerce。</p>
     <ul class="panel-list">
       <li>展示页和内容页迁到 Next.js，后续改版不用再绑旧主题。</li>
       <li>上半年完善了平台监控，用 Beszel、Uptime Kuma、Sentry 看服务器、站点和页面报错。</li>
@@ -90,7 +90,7 @@ hideFooter: true
   </div>
   <div class="panel">
     <p class="panel-kicker">自动化营销系统</p>
-    <p class="overview-copy">这是一个多来源信息集合平台。客户信息、独立站订单和用户行为先汇到一处，再做汇总、整理和挖掘。</p>
+    <p class="overview-copy">这是一个多来源信息集合平台。客户信息、独立站订单和用户行为汇集到平台，再做汇总、整理和挖掘等工作。</p>
     <ul class="panel-list">
       <li>汇集客户档案、订单状态和站内浏览、加购、留资。</li>
       <li>按客户把订单和行为整理到一起，找出可跟进的信息。</li>
@@ -112,12 +112,12 @@ hideFooter: true
 
 <p class="kicker">独立站</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年完成独立站架构重构。官网前台原来在 WordPress 上，页面偏重，改版也绑在旧主题里；展示页和内容页迁到 Next.js，购买继续用 WooCommerce，7 月 29 日全量上线。上半年完善了平台监控，站点能不能打开、服务器是否正常、页面有没有报错，都能及时通知。数据容灾方面，代码、文件和数据库自动化备份到本地和异地服务器。</p>
+<p class="section-lead">今年完成独立站架构重构。官网原来在 WordPress 上，页面偏重，组件无法复用；展示页和内容页迁到 Next.js，购买继续用 WooCommerce，七月底全量上线。上半年完善了平台监控，站点、服务器检查检测，并能及时通知。数据容灾方面，代码、文件和数据库自动化备份到本地和异地服务器。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">架构重构</p>
-    <p class="overview-copy">展示和内容从 WordPress 前台拆出，下单和支付仍走 WooCommerce。7 月 29 日全量上线后，改页面和活动页不用再改旧主题。</p>
+    <p class="overview-copy">采用新的架构，官网部分使用nextjs，电商部分使用WordPress+Woocommerce</p>
   </div>
   <div class="panel is-brand">
     <p class="panel-kicker">监控</p>
