@@ -44,7 +44,7 @@ hideFooter: true
       <strong>交付与基建</strong>
       <ul class="timeline-list">
         <li>独立站迭代和 NE503 Web 端开发</li>
-        <li>海外服务器迁移、跨机自动备份</li>
+       <li>海外服务器迁移、跨机自动备份与平台监控建设</li>
         <li>博客等 AI 提效工具落地</li>
       </ul>
     </div>
@@ -54,7 +54,7 @@ hideFooter: true
     <div class="timeline-body">
       <strong>两条主线启动</strong>
       <ul class="timeline-list">
-        <li>5 月起推进独立站拆分，新架构独立站上线</li>
+     <li>5 月起推进独立站拆分，7 月底新架构独立站全量上线</li>
         <li>同月完成自动化营销系统首版并接入官网</li>
         <li>对接星纵开放平台，上线隧道中转平台</li>
       </ul>
@@ -67,7 +67,7 @@ hideFooter: true
       <ul class="timeline-list">
         <li>自动化营销系统接入业务、运营、物流日常工作。</li>
         <li>NE503 交付完成，Player SDK 封装成通用能力并回接</li>
-        <li>完成物流报价工具</li>
+       <li>完成物流报价工具及 AI 自动化拓客前期预研</li>
       </ul>
     </div>
   </div>
@@ -81,29 +81,29 @@ hideFooter: true
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">独立站</p>
-    <p class="overview-copy">今年完成架构重构。官网前台迁到 Next.js，七月底全量上线，电商部分仍用 WooCommerce。</p>
-    <ul class="panel-list">
-      <li>展示页和内容页迁到 Next.js，后续改版不用再绑旧主题。</li>
-      <li>上半年完善了平台监控，用 Beszel、Uptime Kuma、Sentry 看服务器、站点和页面报错。</li>
-      <li>数据容灾：代码、文件和数据库自动备份到另一台服务器。</li>
+    <p class="overview-copy">完成前后端架构重构并全量上线，同步补齐监控与跨机容灾，访问性能显著提升。</p>
+     <ul class="panel-list">
+      <li>7 月底全量切至新架构，改版与电商解耦。</li>
+      <li>Google CrUX 真实数据全「良好」，首页 LCP 降低 60%。</li>
+      <li>建立监控告警、每周死链巡检与异地自动备份。</li>
     </ul>
   </div>
   <div class="panel">
     <p class="panel-kicker">自动化营销系统</p>
-    <p class="overview-copy">这是一个多来源信息集合平台。客户信息、独立站订单和用户行为汇集到平台，再做汇总、整理和挖掘等工作。</p>
+    <p class="overview-copy">从 0 到 1 搭建统一客户数据与营销工作台，打通多端数据并落地业务日常。</p>
     <ul class="panel-list">
-      <li>汇集客户档案、订单状态和站内浏览、加购、留资。</li>
-      <li>按客户把订单和行为整理到一起，找出可跟进的信息。</li>
-      <li>平台内完成营销邮件群发和独立站表单收集。</li>
+      <li>整合分散在多平台的客户、订单与站内行为数据。</li>
+      <li>提供评分推荐、邮件群发、表单收集与 AI 定时推送。</li>
+      <li>已接入业务、运营、物流三类角色日常使用。</li>
     </ul>
   </div>
   <div class="panel">
     <p class="panel-kicker">NE503</p>
     <p class="overview-copy">Web 端今年交付完成。下半年把 NE301、NE503 上已有的视频流播放器，借助 AI 封装成通用 Player SDK。</p>
     <ul class="panel-list">
-      <li>完成设备管理、视频预览、模型与应用、系统配置。</li>
-      <li>完成 UI 设计，并补齐多语言、暗亮色主题和移动端适配。</li>
-      <li>SDK 方便项目接入，内部按浏览器能力在 MSE、WebCodecs、WebAssembly 之间自适配。</li>
+      <li>主导前端开发与 UI 落地，跟测完成主线交付。</li>
+      <li>攻克跨浏览器 H.265 播放兼容痛点。</li>
+      <li>封装 CamThink Player SDK 并回接项目，便于后续复用。</li>
     </ul>
   </div>
 </div>
@@ -125,7 +125,7 @@ hideFooter: true
   </div>
   <div class="panel">
     <p class="panel-kicker">数据容灾</p>
-    <p class="overview-copy">代码和文件按变化做差量备份，数据库做全量备份，自动送到另一台服务器，并按周期留下可以恢复的版本。</p>
+    <p class="overview-copy">代码和文件按变化做差量备份，数据库做全量备份，自动同步至异地服务器，并按周期留存可恢复版本。</p>
   </div>
 </div>
 
@@ -175,7 +175,7 @@ hideFooter: true
     <p class="panel-kicker">工程与发布</p>
     <p>TypeScript、组件化和目录规范落地。CI 跑 lint、类型检查和单元测试。新官网发布走蓝绿，并做 Lighthouse 和内外链冒烟。</p>
   </div>
-  <div class="panel">
+ <div class="panel">
     <p class="panel-kicker">展示与电商</p>
     <p>改版不再绑在 WordPress 主题上。WooCommerce 密钥走服务端代理，官网与电商的导航、页脚和活动栏保持一致。</p>
   </div>
@@ -244,7 +244,7 @@ hideFooter: true
     <p class="panel-kicker">02</p>
     <h2>SES 邮件群发</h2>
     <p>集成亚马逊 SES，做预检、非法地址拉黑和发送限流，往来邮件按会话归纳。</p>
-    <p class="panel-result">平台内可通过工作流方式建立群发工作流，方便批量进行邮件群发</p>
+      <p class="panel-result">支持平台内按工作流批量群发，免多邮箱切换。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">03</p>
@@ -258,8 +258,7 @@ hideFooter: true
 
 <p class="kicker">NE503</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年完成 NE503 Web 端交付，覆盖设备管理、视频预览、模型与应用和系统配置，完成 UI 设计，并补齐多语言、主题和移动端适配。下半年把 NE301、NE503 已有的视频流播放器封装成通用 Player SDK，按浏览器能力在 MSE、WebCodecs、WebAssembly 之间自适配。</p>
-
+<p class="section-lead">端侧主线完成 Web 端从 0 到 1 交付，并针对 H.265 跨浏览器播放兼容问题沉淀了通用播放器 SDK。</p>
 <div class="cols-2 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">Web 端交付</p>
@@ -330,8 +329,10 @@ hideFooter: true
 </div>
 
 ---
+
 layout: cover
 hideFooter: true
+
 ---
 
 <div class="cover-page">
