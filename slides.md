@@ -44,7 +44,7 @@ hideFooter: true
       <strong>交付与基建</strong>
       <ul class="timeline-list">
         <li>独立站迭代和 NE503 Web 端开发</li>
-       <li>海外服务器迁移、跨机自动备份与平台监控建设</li>
+        <li>海外服务器迁移、跨机自动备份与平台监控建设</li>
         <li>博客等 AI 提效工具落地</li>
       </ul>
     </div>
@@ -54,8 +54,8 @@ hideFooter: true
     <div class="timeline-body">
       <strong>两条主线启动</strong>
       <ul class="timeline-list">
-     <li>5 月起推进独立站拆分，7 月底新架构独立站全量上线</li>
-        <li>同月完成自动化营销系统首版并接入官网</li>
+        <li>5 月起推进独立站拆分，7 月底新架构独立站全量上线</li>
+        <li>7 月完成自动化营销系统首版并接入官网</li>
         <li>对接星纵开放平台，上线隧道中转平台</li>
       </ul>
     </div>
@@ -65,9 +65,9 @@ hideFooter: true
     <div class="timeline-body">
       <strong>业务落地与交付完成</strong>
       <ul class="timeline-list">
-        <li>自动化营销系统接入业务、运营、物流日常工作。</li>
+        <li>自动化营销系统接入业务、运营、物流日常工作</li>
         <li>NE503 交付完成，Player SDK 封装成通用能力并回接</li>
-       <li>完成物流报价工具及 AI 自动化拓客前期预研</li>
+        <li>完成物流报价工具及 AI 自动化拓客前期预研</li>
       </ul>
     </div>
   </div>
@@ -81,30 +81,18 @@ hideFooter: true
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">独立站</p>
-    <p class="overview-copy">完成前后端架构重构并全量上线，同步补齐监控与跨机容灾，访问性能显著提升。</p>
-     <ul class="panel-list">
-      <li>7 月底全量切至新架构，改版与电商解耦。</li>
-      <li>Google CrUX 真实数据全「良好」，首页 LCP 降低 60%。</li>
-      <li>建立监控告警、每周死链巡检与异地自动备份。</li>
-    </ul>
+    <h2>架构重构与稳态保障</h2>
+    <p class="overview-copy">完成官网前台与电商拆分，真实访问性能显著提升；同步补齐平台监控与跨机数据容灾。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">自动化营销系统</p>
-    <p class="overview-copy">从 0 到 1 搭建统一客户数据与营销工作台，打通多端数据并落地业务日常。</p>
-    <ul class="panel-list">
-      <li>整合分散在多平台的客户、订单与站内行为数据。</li>
-      <li>提供评分推荐、邮件群发、表单收集与 AI 定时推送。</li>
-      <li>已接入业务、运营、物流三类角色日常使用。</li>
-    </ul>
+    <h2>多源数据与营销工作台</h2>
+    <p class="overview-copy">从 0 到 1 整合客户、订单与站内行为数据，集成群发与表单能力，落地日常业务跟进。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">NE503</p>
-    <p class="overview-copy">Web 端今年交付完成。下半年把 NE301、NE503 上已有的视频流播放器，借助 AI 封装成通用 Player SDK。</p>
-    <ul class="panel-list">
-      <li>主导前端开发与 UI 落地，跟测完成主线交付。</li>
-      <li>攻克跨浏览器 H.265 播放兼容痛点。</li>
-      <li>封装 CamThink Player SDK 并回接项目，便于后续复用。</li>
-    </ul>
+    <h2>端侧交付与播放器沉淀</h2>
+    <p class="overview-copy">完成 Web 端全量交付，将跨浏览器视频流播放沉淀为通用 Player SDK 并回接。</p>
   </div>
 </div>
 
@@ -112,16 +100,16 @@ hideFooter: true
 
 <p class="kicker">独立站</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年完成独立站架构重构。官网原来在 WordPress 上，页面偏重，组件无法复用；展示页和内容页迁到 Next.js，购买继续用 WooCommerce，七月底全量上线。上半年完善了平台监控，站点、服务器检查检测，并能及时通知。数据容灾方面，代码、文件和数据库自动化备份到本地和异地服务器。</p>
+<p class="section-lead">原官网跑在 WordPress 上，页面偏重、组件难以复用，改版也绑在旧主题里；今年完成前后端拆分，并同步补齐稳定性底座。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">架构重构</p>
-    <p class="overview-copy">采用新的架构，官网部分使用nextjs，电商部分使用WordPress+Woocommerce</p>
+    <p class="overview-copy">展示页和内容页迁至 Next.js，电商交易保留 WordPress + WooCommerce，彻底摆脱旧主题束缚。</p>
   </div>
   <div class="panel is-brand">
-    <p class="panel-kicker">监控</p>
-    <p class="overview-copy">上半年完善平台监控。Beszel 看主机和容器，Uptime Kuma 看站点能不能打开，Sentry 看页面报错，每周一做全站死链巡检。</p>
+    <p class="panel-kicker">平台监控</p>
+    <p class="overview-copy">Beszel 看主机和容器，Uptime Kuma 看站点可用性，Sentry 看页面报错，每周一定时做全站死链巡检。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">数据容灾</p>
@@ -185,20 +173,20 @@ hideFooter: true
 
 <p class="kicker">自动化营销系统</p>
 <h1>项目概览</h1>
-<p class="section-lead">今年落地自动化营销系统。他是一个客户信息采集并汇总多个平台信息的系统。客户信息、独立站订单和用户行为原来分散在不同平台，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集。</p>
+<p class="section-lead">客户资料、订单和用户行为原来分散在多个平台，难以串联跟进；今年搭建统一平台，把数据汇集与日常营销工具收口到一处。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">数据来源</p>
-    <p class="overview-copy">汇集三类数据：客户档案和往来记录，独立站的订单，以及站内浏览、下载、加购和留资。</p>
+    <p class="overview-copy">汇集三类数据：客户档案和往来记录，独立站订单，以及站内浏览、下载、加购和留资行为。</p>
   </div>
   <div class="panel">
-    <p class="panel-kicker">数据处理</p>
-    <p class="overview-copy">先汇总到同一处，再按客户把订单和行为整理到一起，从里面找出值得跟进的信息。</p>
+    <p class="panel-kicker">整理与挖掘</p>
+    <p class="overview-copy">按客户主体把订单、行为轨迹和往来记录归并到一起，筛选出值得跟进的高意向线索。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">营销工具</p>
-    <p class="overview-copy">营销邮件可以在平台里群发，独立站表单也改为平台收集。业务、运营、物流的查看和跟进都在这个系统里完成。</p>
+    <p class="overview-copy">集成营销邮件群发，并用平台自研表单替代原第三方表单（HubSpot / Mailchimp），统一收口数据收集与跟进。</p>
   </div>
 </div>
 
@@ -329,10 +317,8 @@ hideFooter: true
 </div>
 
 ---
-
 layout: cover
 hideFooter: true
-
 ---
 
 <div class="cover-page">
