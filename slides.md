@@ -35,27 +35,27 @@ hideFooter: true
 ---
 
 <p class="kicker">年度节奏</p>
-<h1>2026 年时间线</h1>
+<h1>2026 年工作演进</h1>
 
 <div class="timeline">
   <div class="timeline-item">
     <div class="timeline-time">上半年</div>
     <div class="timeline-body">
-      <strong>交付与基建</strong>
+      <strong>稳交付、打底座</strong>
       <ul class="timeline-list">
-        <li>独立站迭代和 NE503 Web 端开发</li>
-        <li>海外服务器迁移、跨机自动备份与平台监控建设</li>
-        <li>博客等 AI 提效工具落地</li>
+        <li>推进独立站日常迭代与 NE503 Web 端开发</li>
+        <li>补齐海外服务器迁移、平台监控与跨机自动备份</li>
+        <li>落地博客等 AI 提效工具</li>
       </ul>
     </div>
   </div>
   <div class="timeline-item is-peak">
     <div class="timeline-time">年中</div>
     <div class="timeline-body">
-      <strong>两条主线启动</strong>
+      <strong>主动架构升级</strong>
       <ul class="timeline-list">
-        <li>5 月起推进独立站拆分，7 月底新架构独立站全量上线</li>
-        <li>7 月完成自动化营销系统首版并接入官网</li>
+        <li>推进独立站前后端拆分并完成新架构全量上线</li>
+        <li>完成自动化营销系统首版并接入官网</li>
         <li>对接星纵开放平台，上线隧道中转平台</li>
       </ul>
     </div>
@@ -63,10 +63,10 @@ hideFooter: true
   <div class="timeline-item is-peak">
     <div class="timeline-time">下半年</div>
     <div class="timeline-body">
-      <strong>业务落地与交付完成</strong>
+      <strong>业务落地与沉淀</strong>
       <ul class="timeline-list">
-        <li>自动化营销系统接入业务、运营、物流日常工作</li>
-        <li>NE503 交付完成，Player SDK 封装成通用能力并回接</li>
+        <li>自动化营销系统融入业务、运营、物流日常工作</li>
+        <li>NE503 主线交付完成，沉淀通用 Player SDK 并回接</li>
         <li>完成物流报价工具及 AI 自动化拓客前期预研</li>
       </ul>
     </div>
@@ -100,20 +100,20 @@ hideFooter: true
 
 <p class="kicker">独立站</p>
 <h1>项目概览</h1>
-<p class="section-lead">原官网跑在 WordPress 上，页面偏重、组件难以复用，改版也绑在旧主题里；今年完成前后端拆分，并同步补齐稳定性底座。</p>
+<p class="section-lead">原官网基于 WordPress 搭建，页面偏重、组件难以复用。今年围绕架构拆分、平台监控与数据容灾完成升级，兼顾访问体验与运行稳定性。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">架构重构</p>
-    <p class="overview-copy">展示页和内容页迁至 Next.js，电商交易保留 WordPress + WooCommerce，彻底摆脱旧主题束缚。</p>
+    <p class="overview-copy">前后端职责拆分：展示页与内容页迁至 Next.js，电商交易保留 WordPress + WooCommerce，改版不再受旧主题限制。</p>
   </div>
   <div class="panel is-brand">
     <p class="panel-kicker">平台监控</p>
-    <p class="overview-copy">Beszel 看主机和容器，Uptime Kuma 看站点可用性，Sentry 看页面报错，每周一定时做全站死链巡检。</p>
+    <p class="overview-copy">覆盖服务器、站点与页面异常并及时通知：Beszel 监控主机与容器，Uptime Kuma 监测站点可用性，Sentry 追踪报错，每周一巡检全站死链。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">数据容灾</p>
-    <p class="overview-copy">代码和文件按变化做差量备份，数据库做全量备份，自动同步至异地服务器，并按周期留存可恢复版本。</p>
+    <p class="overview-copy">建立本地与异地自动备份机制：代码和文件按变更做差量备份，数据库定时全量备份，同步至异地服务器并按周期留存可恢复版本。</p>
   </div>
 </div>
 
@@ -173,20 +173,46 @@ hideFooter: true
 
 <p class="kicker">自动化营销系统</p>
 <h1>项目概览</h1>
-<p class="section-lead">客户资料、订单和用户行为原来分散在多个平台，难以串联跟进；今年搭建统一平台，把数据汇集与日常营销工具收口到一处。</p>
+<p class="section-lead">今年落地自动化营销系统。他是一个客户信息采集并汇总多个平台信息的系统。客户信息、独立站订单和用户行为原来分散在不同平台，系统先把这些数据汇到一起，再做汇总、整理和挖掘，并集成营销邮件群发、独立站表单收集。</p>
 
 <div class="cols-3 fill">
   <div class="panel is-brand">
     <p class="panel-kicker">数据来源</p>
-    <p class="overview-copy">汇集三类数据：客户档案和往来记录，独立站订单，以及站内浏览、下载、加购和留资行为。</p>
+    <p class="overview-copy">汇集三类数据：客户档案和往来记录，独立站的订单，以及站内浏览、下载、加购和留资。</p>
   </div>
   <div class="panel">
-    <p class="panel-kicker">整理与挖掘</p>
-    <p class="overview-copy">按客户主体把订单、行为轨迹和往来记录归并到一起，筛选出值得跟进的高意向线索。</p>
+    <p class="panel-kicker">数据处理</p>
+    <p class="overview-copy">先汇总到同一处，再按客户把订单和行为整理到一起，从里面找出值得跟进的信息。</p>
   </div>
   <div class="panel">
     <p class="panel-kicker">营销工具</p>
-    <p class="overview-copy">集成营销邮件群发，并用平台自研表单替代原第三方表单（HubSpot / Mailchimp），统一收口数据收集与跟进。</p>
+    <p class="overview-copy">营销邮件可以在平台里群发，独立站表单也改为平台收集。业务、运营、物流的查看和跟进都在这个系统里完成。</p>
+  </div>
+</div>
+
+---
+
+<p class="kicker">自动化营销系统</p>
+<h1>主要能力</h1>
+
+<div class="cols-3 fill">
+  <div class="panel is-brand">
+    <p class="panel-kicker">01</p>
+    <h2>评分与客户推荐</h2>
+    <p>根据浏览、下载、加购、留资等行为自动打分，并做针对性推送。</p>
+    <p class="panel-result">帮助识别更值得跟进的客户，支持意向客户自动分配。</p>
+  </div>
+  <div class="panel">
+    <p class="panel-kicker">02</p>
+    <h2>SES 邮件群发</h2>
+    <p>集成亚马逊 SES，做预检、非法地址拉黑和发送限流，往来邮件按会话归纳。</p>
+    <p class="panel-result">支持平台内按工作流批量群发，免多邮箱切换。</p>
+  </div>
+  <div class="panel">
+    <p class="panel-kicker">03</p>
+    <h2>AI 应用</h2>
+    <p>企业信息挖掘生成公司画像；输出运营总结、业务客户汇总、业务与物流提醒。</p>
+    <p class="panel-result">结果通过飞书和邮件按角色定时推送。</p>
   </div>
 </div>
 
@@ -213,32 +239,6 @@ hideFooter: true
     <h2>跟进订单与运单</h2>
     <p>自动同步独立站、飞书和系统三端的订单与运单状态。</p>
     <p class="panel-result">订单和物流提醒，备货与运输进度可追踪。</p>
-  </div>
-</div>
-
----
-
-<p class="kicker">自动化营销系统</p>
-<h1>主要能力</h1>
-
-<div class="cols-3 fill">
-  <div class="panel is-brand">
-    <p class="panel-kicker">01</p>
-    <h2>评分与客户推荐</h2>
-    <p>根据浏览、下载、加购、留资等行为自动打分，并做针对性推送。</p>
-    <p class="panel-result">帮助识别更值得跟进的客户，支持意向客户自动分配。</p>
-  </div>
-  <div class="panel">
-    <p class="panel-kicker">02</p>
-    <h2>SES 邮件群发</h2>
-    <p>集成亚马逊 SES，做预检、非法地址拉黑和发送限流，往来邮件按会话归纳。</p>
-      <p class="panel-result">支持平台内按工作流批量群发，免多邮箱切换。</p>
-  </div>
-  <div class="panel">
-    <p class="panel-kicker">03</p>
-    <h2>AI 应用</h2>
-    <p>企业信息挖掘生成公司画像；输出运营总结、业务客户汇总、业务与物流提醒。</p>
-    <p class="panel-result">结果通过飞书和邮件按角色定时推送。</p>
   </div>
 </div>
 
